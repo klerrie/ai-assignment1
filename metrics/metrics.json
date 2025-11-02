@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-11-02T00:32:05.037533",
+    "prompt_tokens": 96,
+    "completion_tokens": 70,
+    "total_tokens": 166,
+    "latency_ms": 3352.96,
+    "estimated_cost_usd": 0.0001
+  },
+  {
+    "timestamp": "2025-11-02T00:47:45.298655",
+    "prompt_tokens": 96,
+    "completion_tokens": 64,
+    "total_tokens": 160,
+    "latency_ms": 4689.5,
+    "estimated_cost_usd": 9.6e-05
+  }
+]
